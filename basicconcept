@@ -1,0 +1,2454 @@
+#include<stdio.h>
+#include<limits.h>
+#include<math.h>
+#include<stdbool.h>
+int main()
+{
+    restart://LABLE 
+    int a,b,d,e,n,m;
+    float f;
+    char c;
+    printf ("\n\n[*** SIMPLE FORM OF CHAT BOT ( OPCTION CHAT BOT ) ***]\n\n\n");
+    printf("[ ENTER A ANSWERS IN UPPER CASE APHABATES ONLY ! ]\n\n");
+    quact1: //LABLE
+    for (a=1;a<=100;a++)
+    {
+        printf(" Question is related to : \n");
+        printf (" A. Singe Input.               B. Multipe Inputs ( more than 1 inputs ) \n");
+        printf (" C. Pattern printing.          D. Array ( MATRIX , Determenent )\n");
+        printf (" E. Calendar printing.         F. Number system.");    
+        printf("\nANS :- ");
+        scanf(" %c",&c);
+        if ((c=='A')||(c=='B')||(c=='C')||(c=='D')||(c=='E')||(c=='F'))
+        {
+            break;
+        }
+        else 
+            printf(" INVALID INPUT; PLEASE TRY AGAIN ( remains try %d )\n\n",100-a);
+    }
+    if (c=='A')
+    {
+         printf("\n\n[ *** SINGE INPUT QUESTIONS *** ]  \n\n");
+        for (a=1;a<100;a++)
+        {
+            printf(" Question is : \n");
+            printf (" A. Cheak given ( Integer ) number is even number or odd number. \n");
+            printf (" B. Cheak given ( Integer ) number is prime number or composite number. \n");
+            printf (" C. To print absolute value of given ( integer ) number. \n");
+            printf (" D. To print table of given ( integer ) number. \n");
+            printf (" E. To print factors of given ( integer ) number. \n");
+            printf (" F. To print reverse of given ( integer ) number. \n");
+            printf (" G. To find the highest factor of given ( integer ) number. \n");
+            printf (" H. To calculate grades of students accoding to given ( integer ) marks. \n");
+            printf (" I. To calculate digits of given ( integer ) number. \n");
+            printf (" J. To calculate product of digits of given ( integer ) number. \n");
+            printf (" K. To calculate sum of digits of given ( integer ) number. \n");
+            printf (" L. To calculate sum of even digits of given ( integer ) number. \n");
+            printf (" M. To calculate sum of odd digits of given ( integer ) number. \n");
+            printf (" N. To calculate factorial of given ( integer ) number. \n");
+            printf (" O. Back to previous question.");
+            printf("\nANS :- ");
+            scanf("  %c",&c);
+            if ((c=='A')||(c=='B')||(c=='C')||(c=='D')||(c=='E')||(c=='F')||(c=='G')||(c=='H')||(c=='I')||(c=='J')||(c=='K')||(c=='L')||(c=='M')||(c=='N')||(c=='O'))
+            {
+                break;
+            }
+            else 
+                printf(" INVALID INPUT; PLEASE TRY AGAIN ( remains try %d )\n\n",100-a);
+        }
+
+        if (c=='A')
+        {
+            printf(" \n\nTo check ( Integer ) number is even or odd number \n\n");
+            printf("Enter a ( Integer ) number to check it is a even or odd number : ");
+            scanf("   %d",&n);
+            if(n%2 ==0)
+            {
+                printf("( %d ) is a even number. ",n);
+            }
+            else 
+            {
+                printf("( %d ) is a odd number. ",n);
+            }
+        }
+        else if (c=='B')
+            {
+                printf(" \n\nTo check ( Integer ) number is prime or composite number \n\n");
+                printf("Enter a ( Integer ) number to check it is a prime or composite number : ");
+                scanf("%d",&n);
+                f=true;  
+                for(a=2;a<=(n/2);a++)
+                {
+                    if(n%a==0)
+                    {
+                        f=false;    
+                        break;
+                    }
+                }
+                if (n<=1)
+                {
+                    printf("( %d ) is neither prime number or composite number. ",n); 
+                }
+                else if (f==true)
+                     {
+                        printf("( %d ) is a prime number. ",n); 
+                     }
+                     else 
+                          printf("( %d ) is a composite number. ",n); 
+            }
+            else if (c=='C')
+                 {
+                    printf ("\n\nTo print absolute value of given ( integer ) number\n\n");
+                    printf("Enter a ( Integer ) number to print it's absolute value : ");
+                    scanf("%d",&n);
+                    if(n>=0)
+                    {
+                        printf("Absolute vale of %d is : %d",n,n);
+                    }
+                    else 
+                          printf("Absolute vale of %d is : %d",n,-n);
+                 }
+                 else if (c=='D')
+                      {
+                        printf ("\n\nTo print table of given ( integer ) number.\n\n");
+                        printf("Enter a ( Integer ) number to print it's table : ");
+                        scanf("%d",&n);
+                        for(a=1;a<=10;a++)
+                        {
+                            printf(" %d  X  %d  =  %d. \n",n,a,n*a);
+                        }
+                      }
+                      else if (c=='E')
+                           {
+                            
+                            printf ("\n\nTo print factors of given ( integer ) number\n\n");
+                            printf("Enter a ( Integer ) number to print it's factors : ");
+                            scanf("%d",&n);
+                            printf ("\n Factors of %d is : ",n);
+                            for (a=1;a<n;a++)
+                            {
+                                if (n%a==0)
+                                {
+                                    printf(" %d ,",a);
+                                }
+                            }
+                            printf(" %d",n);
+                           }
+                           else if (c=='F')
+                                {
+                                    printf ("\n\nTo print reverse of given ( integer ) number. \n\n");
+                                    printf("Enter a ( Only Positive Integer ) number to print it's reverse : ");
+                                    scanf("%d",&n);
+                                    printf("Reverse of %d is : ",n);
+                                    while (n!=0)
+                                    {
+                                        a=n%10;
+                                        n=n/10;
+                                        printf("%d",a);
+                                    }
+                                }
+                                else if (c=='G')
+                                     {
+                                        b=0;
+                                        printf ("\n\nTo find the highest factor of given ( integer ) number. \n\n");
+                                        printf("Enter a ( Integer ) number to print it's highest factor : ");
+                                        scanf("%d",&n);
+                                        for (a=1;a<n;a++)
+                                        {
+                                            if (n%a==0)
+                                            {
+                                                b=a;
+                                            }
+                                        }
+                                        printf ("\n Highest Factor  of %d is : %d ",n,b);
+                                     }
+                                     else if (c=='H')
+                                          {
+                                             printf ("\n\nTo calculate grades of students accoding to given ( integer ) marks. \n\n");
+                                             printf("Enter a ( Integer ) number to print grade accoding to it : ");
+                                             scanf("%d",&n);
+                                             printf( " GRADE RANGE'S :\n 81 to 100 ~ Grade A \n 61 to 80 ~ Grade B \n 41 to 60 ~ Grade C \n 0 to 40~ Fail !! \n");
+                                             if((n>=81)&&(n<=100))
+                                             {
+                                                printf ("Grade for %d marks is A.",n);
+                                             }
+                                             else if (n>=61)
+                                                  {
+                                                    printf ("Grade for %d marks is B.",n);
+                                                  }
+                                                  else if (n>=41)
+                                                        {
+                                                            printf ("Grade for %d marks is C.",n);
+                                                        }
+                                                        else 
+                                                            printf ("You are fail with marks %d.",n);
+                                          }
+                                          else if (c=='I')
+                                               {
+                                                printf ("\n\nTo calculate digits of given ( integer ) number. \n\n");
+                                                printf("Enter a ( Integer ) number to print it's number of digits : ");
+                                                scanf("%d",&n);
+                                                b=0;
+                                                a=n;
+                                                while (n!=0)
+                                                {
+                                                    n/=10;
+                                                    b++;
+                                                }
+                                                printf ("Number of digits in %d are is %d.",a,b);
+                                               }
+                                               else if (c=='J')
+                                                    {
+                                                         printf ("\n\nTo calculate product of digits of given ( integer ) number. \n\n");
+                                                         printf("Enter a ( Integer ) number to print product of it's digits : ");
+                                                         scanf("%d",&n);
+                                                         b=1;
+                                                         a=n;
+                                                         while (n!=0)
+                                                         {
+                                                            b*=(n%10);
+                                                            n/=10;
+                                                         }
+                                                         printf ("Product of digits of number %d is %d.",a,b);
+                                                    }
+                                                    else if (c=='K')
+                                                         {
+                                                            printf ("\n\nTo calculate sum of digits of given ( integer ) number. \n\n");
+                                                            printf("Enter a ( Integer ) number to print sum of it's digits : ");
+                                                            scanf("%d",&n);
+                                                            b=0;
+                                                            a=n;
+                                                            while (n!=0)
+                                                            {
+                                                                b+=(n%10);
+                                                                n/=10;
+                                                            }
+                                                            printf ("Sum of digits of number %d is %d.",a,b);
+                                                         }
+                                                         else if (c=='L')
+                                                              {
+                                                                printf ("\n\nTo calculate sum of even digits of given ( integer ) number. \n\n");
+                                                                printf("Enter a ( Integer ) number to print sum of it's even digits : ");
+                                                                scanf("%d",&n);
+                                                                b=0;
+                                                                d=0;
+                                                                a=n;
+                                                                while (n!=0)
+                                                                {
+                                                                    d=(n%10);
+                                                                    if(d%2==0)
+                                                                    {
+                                                                        b+=d;
+                                                                    }
+                                                                    n/=10;
+                                                                }
+                                                                printf ("Sum of even digits of number %d is %d.",a,b);
+                                                              }
+                                                              else if (c=='M')
+                                                                   {
+                                                                    printf ("\n\nTo calculate sum of odd digits of given ( integer ) number. \n\n");
+                                                                    printf("Enter a ( Integer ) number to print sum of it's odd digits : ");
+                                                                    scanf("%d",&n);
+                                                                    b=0;
+                                                                    d=0;
+                                                                    a=n;
+                                                                    while (n!=0)
+                                                                    {
+                                                                        d=(n%10);
+                                                                        if(d%2!=0)
+                                                                        {
+                                                                             b+=d;
+                                                                        }
+                                                                        n/=10;
+                                                                    }
+                                                                    printf ("Sum of odd digits of number %d is %d.",a,b);
+                                                                   }
+                                                                   else if (c=='N')
+                                                                        {
+                                                                             printf ("\n\nTo calculate factorial of given ( integer ) number. \n\n");
+                                                                             printf("Enter a ( Integer ) number to print it's factorial : ");
+                                                                             scanf(" %d",&n);
+                                                                             b=1;
+                                                                             for(a=1;a<=n;a++)
+                                                                             {
+                                                                                b*=a;
+                                                                             }
+                                                                             printf ("Factorial of %d is : %d ",n,b);
+                                                                        }
+                                                                        else if (c=='O')
+                                                                             {
+                                                                                goto quact1;
+                                                                             }
+    }
+    else if (c=='B')
+        {
+             printf("\n\n[ *** MUTIPE INPUT'S QUESTIONS *** ]  \n\n");
+            for (a=1;a<100;a++)
+            {
+                printf(" Question is : \n");
+                printf (" A. Take cost price and seling price as input to determine wether the seller has make profit,loss,no profit no loss. Also determine how much profit he made or loss he incorred. \n");
+                printf (" B. Take a three numbers input and tell if they can be the sides of a trianglr. \n");
+                printf (" C. Take a three numbers input and find greatest of them. \n");
+                printf (" D. Take a three numbers input and find least of them.. \n");
+                printf (" E. Take a input co-ordinates (x,y) of point and ( WCP ) to find out if it lies in the 1st Quadrant, 2nd Quadrant, 3rd Quadrant, 4th Quadrant, on x-axis, on y-axis or at the origin. \n");
+                printf (" F. Take a two numbers input and swap them. \n");
+                printf (" G. Take a inputs base and exponent of number ( a^b; b is exponent of a number ) to find it's vaue . \n");
+                printf (" H. Take a two numbers input and find gratest of them. \n");
+                printf (" I. Take a Three numbers input and find avrage of them. \n");
+                printf (" J. Take a two numbers input and check both are positive, both are negative or one positive and one negative. \n");
+                printf (" K. Take a two numbers input and find the least common mulltiple ( LCM ) of them. \n");
+                printf (" L. Take a two numbers input and find the greatest common factor ( GCF ) of them.. \n");
+                printf (" M. Take a two complex number as input and find subtraction of them. \n");
+                printf (" N. Take a two complex number as input and find addition of them. \n");
+                printf (" O. Back to previous question.");
+                printf("\nANS :- ");
+                scanf("  %c",&c);
+                if ((c=='A')||(c=='B')||(c=='C')||(c=='D')||(c=='E')||(c=='F')||(c=='G')||(c=='H')||(c=='I')||(c=='J')||(c=='K')||(c=='L')||(c=='M')||(c=='N')||(c=='O'))
+                {
+                    break;
+                }
+                else 
+                    printf(" INVALID INPUT; PLEASE TRY AGAIN ( remains try %d )\n\n",100-a);
+            }
+            if (c=='A')
+            {
+                printf(" \n\nTake cost price and seling price as input to determine wether the seller has make profit,loss,no profit no loss. Also determine how much profit he made or loss he incorred. \n\n");
+                printf("Enter a cost price of items : ");
+                scanf("   %d",&n);
+                printf("Enter a seling price of items : ");
+                scanf("   %d",&m);
+                if (n==m)
+                {
+                    printf(" Seller has make no profit; no loss.");
+                }
+                else if (n>m)
+                    {
+                        printf(" Seller has make loss of %d ", n-m);
+                    }
+                    else if (n<m)
+                    {
+                        printf(" Seller has make profit of %d ", m-n);
+                    }
+            }
+            else if (c=='B')
+                 {
+                    printf ("\n\nTake a three numbers input and tell if they can be the sides of a triangle. \n\n");
+                    printf("Enter a first side of triangle : ");
+                    scanf(" %d",&n);
+                    printf("Enter a second side of triangle : ");
+                    scanf(" %d",&a);
+                    printf("Enter a third side of triangle : ");
+                    scanf(" %d",&b);
+                    if(((a+b)>n)&&((a+n)>b)&&((n+b)>a))
+                    {
+                        printf(" %d , %d , %d are sides of triangle.",a,b,n);
+                    }
+                    else
+                        printf(" %d , %d , %d are can not be a sides of triangle.",n,a,b);
+                 }
+                 else if (c=='C')
+                     {
+                        printf ("\n\nTake a three numbers input and find greatest of them.\n\n");
+                        printf("Enter a first number : ");
+                        scanf(" %d",&n);
+                        printf("Enter a second number : ");
+                        scanf(" %d",&a);
+                        printf("Enter a third number : ");
+                        scanf(" %d",&b);
+                        if ((a==b)&&(b==n)&&(n==a))
+                        {
+                            printf ("( %d %d %d ) those numbers are same. ",a,b,n);
+                        }
+                        else if(n>a)
+                        {
+                            if (n>b)
+                            {
+                                printf("%d is gretest number out of ( %d %d %d )",n,a,n,b);
+                            }
+                            else 
+                                printf("%d is gretest number out of ( %d %d %d )",b,a,n,b);
+                        }
+                        else if (a>b)
+                             {
+                                printf("%d is gretest number out of ( %d %d %d )",a,a,n,b);
+                             }
+                             else 
+                                 printf("%d is gretest number out of ( %d %d %d )",b,a,n,b);
+                     }
+                     else if (c=='D')
+
+                      {
+                        printf ("\n\nTake a three numbers input and find least of them.\n\n");
+                        printf("Enter a first number : ");
+                        scanf(" %d",&n);
+                        printf("Enter a second number : ");
+                        scanf(" %d",&a);
+                        printf("Enter a third number : ");
+                        scanf(" %d",&b);
+                        if ((a==b)&&(b==n)&&(n==a))
+                        {
+                            printf ("( %d %d %d ) those numbers are same. ",a,b,n);
+                        }
+                        else if(n<a)
+                        {
+                            if (n<b)
+                            {
+                                printf("%d is least number out of ( %d %d %d )",n,a,n,b);
+                            }
+                            else 
+                                printf("%d is least number out of ( %d %d %d )",b,a,n,b);
+                        }
+                        else if (a<b)
+                             {
+                                printf("%d is least number out of ( %d %d %d )",a,a,n,b);
+                             }
+                             else 
+                                 printf("%d is least number out of ( %d %d %d )",b,a,n,b);
+                        }
+                        else if (c=='E')
+                           {
+                            
+                            printf ("\n\nTake a input co-ordinates (x,y) of point and ( WCP ) to find out if it lies in the 1st Quadrant, 2nd Quadrant, 3rd Quadrant, 4th Quadrant, on x-axis, on y-axis or at the origin.\n\n");
+                            printf("Enter a X co-ordinat of point : ");
+                            scanf(" %d",&a);
+                            printf("Enter a Y co-ordinat of point : ");
+                            scanf(" %d",&b);
+                            if(a==0)
+                            {
+                                if(b==0)
+                                {
+                                    printf("Point lies at origen P(%d,%d) ",a,b);
+                                }
+                                else 
+                                    printf("Point lies on y-axis P(%d,%d) ",a,b);
+                            }
+                            else if (a>0)
+                                    {
+                                        if (b==0)
+                                        {
+                                            printf("Point lies on X-axis P(%d,%d) ",a,b);
+                                        }
+                                        else if (b<0)
+                                                {
+                                                    printf("Point lies at 4th Quadrant P(%d,%d) ",a,b);
+                                                }
+                                            else
+                                                 printf("Point lies at 1st Quadrant P(%d,%d) ",a,b);
+                                    }
+                                else if (b==0)
+                                        {
+                                             printf("Point lies on X-axis P(%d,%d) ",a,b);
+                                        }
+                                     else if (b>0)
+                                            {
+                                                printf("Point lies at 2nd Quadrant P(%d,%d) ",a,b);
+                                            }
+                                         else 
+                                              printf("Point lies at 3rd Quadrant P(%d,%d) ",a,b);
+                            }
+                            else if (c=='F')
+                                {
+                                    printf ("\n\nTake a two numbers input and swap them. \n\n");
+                                    printf("Enter a first number : ");
+                                    scanf(" %d",&n);
+                                    printf("Enter a second number : ");
+                                    scanf(" %d",&a);
+                                    printf (" Numbers before swaping a=%d , b=%d ",a,n);
+                                    n+=a;
+                                    a=n-a;
+                                    n=n-a;
+                                    printf("numbers after swaping a=%d , b=%d ",a,n);
+                                }
+                                else if (c=='G')
+                                     {
+                                        b=0;
+                                        printf ("\n\n Take a inputs base and exponent of number ( a^b; b is exponent of a number ) to find it's vaue. \n\n");
+                                        printf("Enter a number : ");
+                                        scanf(" %d",&n);
+                                        printf("Enter a power of number : ");
+                                        scanf(" %d",&a);
+                                        f=0;
+                                        f=pow(n,a);
+                                        printf("Vale of %d^%d is equal to %.2f.",n,a,f);
+                                     }
+                                     else if (c=='H')
+                                          {
+                                             printf ("\n\nTake a two numbers input and find gratest of them. \n\n"); 
+                                             printf("Enter a first number : ");
+                                             scanf(" %d",&n);
+                                             printf("Enter a second number : ");
+                                             scanf(" %d",&a);
+                                             if (n==a)
+                                             {
+                                                printf("( %d , %d ) both number are same. ",a,n);
+                                             }
+                                             else if(n>a)
+                                                {
+                                                    printf("%d is gretest number out of ( %d , %d )",n,a,n);
+                                                }
+                                                else 
+                                                    printf("%d is gretest number out of ( %d , %d )",a,n,a);
+                                          }
+                                          else if (c=='I')
+                                               {
+                                                printf ("\n\nTake a Three numbers input and find avrage of them.\n\n");
+                                                printf("Enter a first number : ");
+                                                scanf(" %d",&n);
+                                                printf("Enter a second number : ");
+                                                scanf(" %d",&a);
+                                                printf("Enter a third number : ");
+                                                scanf(" %d",&b);
+                                                f=((a+b+n)/3);
+                                                printf("Avrage of ( %d , %d , %d ) those are : %.2f",a,b,n,f);
+                                               }
+                                               else if (c=='J')
+                                                    {
+                                                         printf ("\n\nTake a two numbers input and check both are positive, both are negative or one positive and one negative.\n\n"); 
+                                                         printf("Enter a first number : ");
+                                                         scanf(" %d",&a);
+                                                         printf("Enter a second number : ");
+                                                         scanf(" %d",&b);
+                                                         if (a==0)
+                                                         {
+                                                            if (b==0)
+                                                            {
+                                                                printf ("( %d , %d ) Both numbers are zero",a,b);
+                                                            }
+                                                            else if (b>0)
+                                                                    {
+                                                                        printf("( %d , %d ) one number (%d) is zero and one number (%d) is positive number.",a,b,a,b);
+                                                                    }
+                                                                 else 
+                                                                    printf("( %d , %d ) one number (%d) is zero and one number (%d) is negative number.",a,b,a,b);
+                                                         }
+                                                         else if (a>0)
+                                                                {
+                                                                    if (b==0)
+                                                                    {
+                                                                        printf ("( %d , %d ) one number (%d) is positive number and one number (%d) is zero",a,b,a,b);
+                                                                    }
+                                                                    else if (b>0)
+                                                                            {
+                                                                                printf("( %d , %d ) both numbers are positives.",a,b);
+                                                                            }
+                                                                        else 
+                                                                            printf("( %d , %d ) one number (%d) is positive number and one number (%d) is negative number.",a,b,a,b);
+                                                                }
+                                                                else 
+                                                                {
+                                                                     if (b==0)
+                                                                    {
+                                                                        printf ("( %d , %d ) one number (%d) is negative number and one number (%d) is zero",a,b,a,b);
+                                                                    }
+                                                                    else if (b>0)
+                                                                            {
+                                                                                printf("( %d , %d )  one number (%d) is negative number and one number (%d) is positive number.",a,b,a,b);
+                                                                            }
+                                                                        else 
+                                                                            printf("( %d , %d ) both are negative number.",a,b);
+                                                                }
+                                                    }
+                                                    else if (c=='K')
+                                                         {
+                                                            printf ("\n\nTake a two numbers input and find the least common mulltiple ( LCM ) of them.\n\n");
+                                                            printf("Enter a first number : ");
+                                                            scanf(" %d",&a);
+                                                            printf("Enter a second number : ");
+                                                            scanf(" %d",&b);
+                                                            if ((a<0)|| (b<0))
+                                                            {
+                                                                printf("There are no lcm of negative number.");
+                                                            } 
+                                                            else 
+                                                                {   for (n = 1; n <= a && n <= b; ++n) 
+                                                                    {
+                                                                        if (a % n == 0 && b % n == 0) 
+                                                                            {
+                                                                                d = n;
+                                                                            }
+                                                                    }
+                                                                    f = (a * b) / d;
+
+                                                                    printf("LCM of %d and %d is %.2f",a,b, f);
+                                                                }
+                                                         }
+                                                         else if (c=='L')
+                                                              {
+                                                                printf ("\n\nTake a two numbers input and find the greatest common factor ( GCF ) of them.\n\n");
+                                                                printf("Enter a first number : ");
+                                                                scanf(" %d",&a);
+                                                                printf("Enter a second number : ");
+                                                                scanf(" %d",&b);
+                                                                 for (n = 1; n <= a && n <= b; ++n) 
+                                                                 {
+                                                                    if (a % n == 0 && b % n == 0) 
+                                                                    {
+                                                                        d = n;
+                                                                    }
+                                                                }
+                                                                printf("GCF of %d and %d is %d",a,b, d);
+                                                              }
+                                                              else if (c=='M')
+                                                                   {
+                                                                    printf ("\n\nTake a two complex number as input and find subtraction of them.\n\n");
+                                                                    float v,w,x,y,z;
+                                                                    printf("Enter real and imaginary parts of first complex number: ");
+                                                                    scanf("%f %f", &v, &w);
+                                                                    printf("Enter real and imaginary parts of second complex number: ");
+                                                                    scanf("%f %f", &z, &f);
+                                                                    printf("First complex number is: %.2f + %.2fi\n", v, w);
+                                                                    printf("Second complex number is: %.2f + %.2fi\n", z, f);
+                                                                    x = v - z;
+                                                                    y = w - f;
+                                                                    if (y>0  || y==0 )
+                                                                    {
+                                                                        printf("Sum of the complex numbers: %.2f + %.2fi", x, y);
+                                                                    }
+                                                                    else
+                                                                        {
+                                                                            printf("Sum of the complex numbers: %.2f - %.2fi", x, -y);
+                                                                        }
+                                                                   }
+                                                                   else if (c=='N')
+                                                                        {
+                                                                             printf ("\n\nTake a two complex number as input and find Addition of them.\n\n");
+                                                                             float v,w,x,y,z;
+                                                                             printf("Enter real and imaginary parts of first complex number: ");
+                                                                             scanf("  %f   %f", &v, &w);
+                                                                             printf("Enter real and imaginary parts of second complex number: ");
+                                                                             scanf("  %f  %f", &z, &f);
+                                                                             printf("First complex number is: %.2f + %.2fi\n", v, w);
+                                                                             printf("Second complex number is: %.2f + %.2fi\n", z, f);
+                                                                             x = v + z;
+                                                                             y = w + f;
+                                                                             printf("Sum of the complex numbers: %.2f + %.2fi", x, y);
+                                                                        }
+                                                                        else if (c=='O')
+                                                                             {
+                                                                                goto quact1;
+                                                                             }
+        }
+        else if (c=='E')
+             {
+                int year, month;
+
+                printf ("\n\nTo print calendar.\n\n");
+                printf("Enter Year :");
+                scanf("%d", &year);
+
+                const char *months[] = {"", "January", "February", "March", "April", "May", "June","July", "August", "September", "October", "November", "December"};
+
+                for (month = 1; month <= 12; month++)
+                {
+                    // Calculate number of days in month
+                    int daysinMonth;
+                    if (month == 2)
+                    {
+                        if ((year % 4 == 0 && year % 100 != 0) || (year % 400 == 0))
+                        daysinMonth = 29;
+                        else
+                        daysinMonth = 28;
+                    }
+                    else if (month == 4 || month == 6 || month == 9 || month == 11)
+                            daysinMonth = 30;
+                        else
+                            daysinMonth = 31;
+
+                    // Calculate first day of month using Zeller's Congruence
+                    int m = month, y = year;
+                    if (m < 3)
+                    {
+                        m += 12;
+                        y -= 1;
+                    }
+                    int a = y % 100;
+                    int b = y / 100;
+                    int firstDay = (1 + (13 * (m + 1)) / 5 + a + (a / 4) + (b / 4) - 2 * b) % 7;
+                    firstDay = (firstDay + 5) % 7;  // Adjusting for Monday-start week
+
+                    // Display calendar header
+                    printf("\n       ~ %s  %d ~\n\n", months[month], year);
+                    printf("  Mon  Tue  Wed  Thu  Fri  Sat  Sun\n");
+
+                    // Print initial spaces for first day alignment
+                    for (int i = 0; i < firstDay; i++)
+                    {
+                        printf("     ");
+                    }
+
+                    // Print days of the month
+                    for (int day = 1; day <= daysinMonth; day++)
+                    {
+                        printf("%5d", day);
+                        if ((day + firstDay) % 7 == 0)
+                        {
+                            printf("\n");
+                        }
+                    }
+                    printf("\n\n**************************************\n\n");
+                }
+            }
+             else if (c=='C')
+                    {
+                         printf("\n\n[ *** PATTERN PRINTING *** ]  \n\n");
+                        for (a=1;a<100;a++)
+                        {
+                            printf(" Question is : \n");
+                            printf (" A. Take a input side of square and print solid squar of stars pattern. \n");
+                            printf (" B. Take a input side of square and print numeric square pattern. \n");
+                            printf (" C. Take a input side of square and print repeated row number square pattern. \n");
+                            printf (" D. Take a input side of square and print aphabet matrix pattern. \n");
+                            printf (" E. Take a input side of square and print constant row aphabet square pattern. \n");
+                            printf (" F. Take a input height and base ( h = b ) of triangle in single veriabe and print right angle triangle of repeated alphabets pattern. \n");
+                            printf (" G. Take a input length and width of rectangle and print solid rectange of star pattern. \n");
+                            printf (" H. Take a input height and base ( h = b ) of triangle in single veriabe and print right-angle triangle star pattern. \n");
+                            printf (" I. Take a input height and base ( h = b ) of triangle in single veriabe and print right-angle triangle number pattern. \n");
+                            printf (" J. Take a input height and base ( h = b ) of triangle in single veriabe and print right-angle triangle constant row alphabets pattern. \n");
+                            printf (" K. Take a input height and base ( h = b ) of triangle in single veriabe and print mixed triangle pattern (row 1 = 1; row 2 = A B ; row 3 =1 2 3; and so on). \n");
+                            printf (" L. Take a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle star pattern. \n");
+                            printf (" M. Take a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle number pattern. \n");
+                            printf (" N. Take a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle of repeated numbers pattern. \n");
+                            printf (" O. Take a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle descending number pattern. \n");
+                            printf (" P. Take a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle alphabet pattern. \n");
+                            printf (" Q. Take a input height and base ( h = b ) of triangle in single veriabe and print right-angle triangle of odd numbers pattern. \n");
+                            printf (" R. Take a input height and base ( h = b ) of triangle in single veriabe and print flodis triangle number pattern. \n");
+                            printf (" S. Take a input height and base ( h = b ) of triangle in single veriabe and print alternating binary triange pattern. \n");
+                            printf (" T. Take a input height and base ( h = b ) of triangle in single veriabe and print pascal's triangle pattern. \n");
+                            printf (" U. Take a input height and base ( h = b ) of triangle in single veriabe and print right-aligned binary triange pattern. \n");
+                            printf (" V. Take a input length and width of rhombus in single veriabe and print star rhombus pattern. \n");
+                            printf (" W. Take a input height of pyramid in single veriabe and print pallindromic pattern. \n");
+                            printf (" X. Back to previous question.");
+                            printf("\nANS :- ");
+                            scanf("  %c",&c);
+                            if ((c=='A')||(c=='B')||(c=='C')||(c=='D')||(c=='E')||(c=='F')||(c=='G')||(c=='H')||(c=='I')||(c=='J')||(c=='K')||(c=='L')||(c=='M')||(c=='N')||(c=='O')||(c=='P')||(c=='Q')||(c=='R')||(c=='S')||(c=='T')||(c=='U')||(c=='V')||(c=='W')||(c=='X'))
+                            {
+                                break;
+                            }
+                            else 
+                            printf(" INVALID INPUT; PLEASE TRY AGAIN ( remains try %d )\n\n",100-a);
+                        }
+                        switch (c)
+                        {
+                            case 'A' :  {
+                                            printf(" \n\nTake a input side of square and print solid squar of stars pattern.\n\n");
+                                            printf( " Enter a side of square :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nSolid squar of stars pattern while side is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=n;b++)
+                                                {
+                                                    printf("* ");
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'B' :  {
+                                            printf(" \n\nTake a input side of square and print numeric square pattern.\n\n");
+                                            printf( " Enter a side of square :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nSquar of numeric pattern while side is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=n;b++)
+                                                {
+                                                    printf("%d ",b);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'C' :  {
+                                            printf(" \n\nTake a input side of square and print repeated row number square pattern.\n\n");
+                                            printf( " Enter a side of square :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nSquar of repeated row number pattern while side is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=n;b++)
+                                                {
+                                                    printf("%d ",a);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'D' :  {
+                                            printf(" \n\nTake a input side of square and print aphabet matrix pattern.\n\n");
+                                            printf( " Enter a side of square :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nSquar aphabet matrix pattern while side is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=n;b++)
+                                                {
+                                                    printf("%c ",64+b);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'E' :  {
+                                            printf(" \n\nTake a input side of square and print constant row aphabet square pattern.\n\n");
+                                            printf( " Enter a side of square :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nConstant row aphabet square pattern while side is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=n;b++)
+                                                {
+                                                    printf("%c ",64+a);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'F' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print right angle triangle of repeated alphabets pattern.\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\n Right angle triangle of repeated alphabets pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=a;b++)
+                                                {
+                                                    printf("%c ",64+a);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'G' :  {
+                                            printf(" \n\nTake a input length and width of rectangle and print solid rectange of star.\n\n");
+                                            printf( " Enter a length of rectangle : ");
+                                            scanf ("  %d",&n);
+                                            printf( " Enter a width of rectangle : ");
+                                            scanf ("  %d",&m);
+                                            printf(" \n\n solid rectange of star pattern while length is = %d and width = %d \n\n",n,m);
+                                            for (a=1;a<=m;a++)
+                                            {
+                                                for ( b=1;b<=n;b++)
+                                                {
+                                                    printf("* ");
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'H' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print right-angle triangle star pattern.\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\n Right angle triangle of repeated alphabets pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=a;b++)
+                                                {
+                                                    printf("* ");
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'I' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print right-angle triangle number pattern.\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\n Right-angle triangle number pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=a;b++)
+                                                {
+                                                    printf("%d ",b);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'J' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print right-angle triangle constant row alphabets pattern.\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\n Right-angle triangle constant row alphabets pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=a;b++)
+                                                {
+                                                    printf("%c ",64+a);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'K' :  {
+                                            printf(" \n\n Take a input height and base ( h = b ) of triangle in single veriabe and print mixed triangle pattern (row 1 = 1; row 2 = A B ; row 3 =1 2 3; and so on).\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\n Right-angle triangle mixed triangle pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=a;b++)
+                                                {
+                                                    if( a%2==0)
+                                                    {
+                                                        printf("%c ",64+b);
+                                                    }
+                                                    else
+                                                        printf("%d ",b);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'L' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle star pattern.\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nInverted right-angle triangle star pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=(n+1)-a;b++)
+                                                {
+                                                    printf("* ");
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'M' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle number pattern\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nInverted right-angle triangle number pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=(n+1)-a;b++)
+                                                {
+                                                    printf("%d ",b);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                            
+                                        }
+                            case 'N' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle of repeated numbers pattern.\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nInverted right-angle triangle repeated numbers pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=(n+1)-a;b++)
+                                                {
+                                                    printf("%d ",a);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'O' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle descending number pattern.\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nInverted right-angle triangle descending numbers pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=(n+1)-a;b++)
+                                                {
+                                                    printf("%d ",(n+1)-a);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'P' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print inverted right-angle triangle alphabet pattern.\n\n");
+                                            printf( " Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nInverted right-angle triangle alphabet pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=(n+1)-a;b++)
+                                                {
+                                                    printf("%C ",64+a);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'Q' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print right-angle triangle of odd numbers pattern.\n\n");
+                                            printf(" Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nRight-angle triangle of odd numbers pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=a;b++)
+                                                {
+                                                    printf("%d ",2*b-1);
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'R' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print flodis triangle number pattern.\n\n");
+                                            printf(" Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nFlodis triangle number pattern while base and height is = %d.\n\n",n);
+                                            d=1;
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=a;b++)
+                                                {
+                                                    printf("%d ",d);
+                                                    d++;
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'S' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print alternating binary triange pattern.\n\n");
+                                            printf(" Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nAlternating binary triange pattern while base and height is = %d.\n\n",n);
+                                            for (a=1;a<=n;a++)
+                                            {
+                                                for ( b=1;b<=a;b++)
+                                                {
+                                                    if ((a+b)%2==0)
+                                                        {
+                                                            printf("1 ");
+                                                        }
+                                                    else
+                                                        printf("0 ");
+                                                }
+                                                printf ("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'T' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print pascal's triangle pattern.\n\n");
+                                            printf(" Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nPascal's triangle pattern while base and height is = %d.\n\n",n);
+                                            for (a = 0; a < n; a++) 
+                                            {
+                                                d = 1;
+                                                for (b = 0; b < n - a; b++)
+                                                    printf("  ");
+                                                for (m = 0; m <= a; m++) 
+                                                {
+                                                    printf("%4d", d); 
+                                                    d = d * (a - m) / (m + 1); 
+                                                }
+                                                printf("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'U' :  {
+                                            printf(" \n\nTake a input height and base ( h = b ) of triangle in single veriabe and print right-aligned binary triange pattern.\n\n");
+                                            printf(" Enter a height and base ( h = b ) of triange :");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nRight-aligned binary triange pattern while base and height is = %d.\n\n",n);
+                                            for(a = 1; a <= n; a++) 
+                                            {
+                                                for(d = 1; d <= n - a; d++)
+                                                {
+                                                    printf(" ");
+                                                }
+                                                for(int b = 1; b <= a; b++) 
+                                                {
+                                                    if(b % 2 == 1)
+                                                        printf("1");
+                                                    else
+                                                        printf("0");
+                                                }
+                                                printf("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'V' :  {
+                                            printf(" \n\nTake a input length and width of rhombus in single veriabe and print star rhombus pattern.\n\n");
+                                            printf(" Enter a length and width of ( b = d ) rombus : ");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nStar rhombus pattern while length and width is = %d.\n\n",n);
+                                            for (a = 0; a < n; a++) 
+                                            {
+                                                for (b = 0; b < n - a; b++)
+                                                    printf("  ");
+                                                for (m = 0; m <=n; m++) 
+                                                {
+                                                    printf("* "); 
+                                                }
+                                                printf("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'W' :  {
+                                            printf(" \n\nTake a input height of pyramid in single veriabe and print pallindromic pattern.\n\n");
+                                            printf(" Enter a height of pyramid : ");
+                                            scanf ("  %d",&n);
+                                            printf(" \n\nPallindromic pattern while length and width is = %d.\n\n",n);
+                                            for (a = 1; a <= n; a++) 
+                                            {
+                                                for (int space = 1; space <= n - a; space++) 
+                                                {
+                                                    printf("  ");
+                                                }
+                                                for (b = a; b >= 1; b--) 
+                                                {
+                                                    printf("%d ", b);
+                                                }
+                                                for (d = 2; d <= a; d++) 
+                                                {
+                                                    printf("%d ", d);
+                                                }
+                                                printf("\n");
+                                            }
+                                            break;
+                                        }
+                            case 'X' :  {
+                                            goto quact1;
+                                            break;
+                                        }
+                            default :   printf(" INVALID INPUT; PLEASE TRY AGAIN !!!");
+                        }
+                    }
+                    else if (c=='D')
+                        {
+                            replay2: //lable 
+                            printf("\n\n[ *** ARRAY ( matrix , DETERMENENT ) *** ]  \n\n");
+                            for (a=1;a<100;a++)
+                            {
+                                printf(" Question reated to : \n");
+                                printf (" A. 1D Array.              B. 2D Array. \n");
+                                printf("\nANS :- ");
+                                scanf("  %c",&c);
+                                if ((c=='A')||(c=='B'))
+                                {
+                                    break;
+                                }
+                                else 
+                                printf(" INVALID INPUT; PLEASE TRY AGAIN ( remains try %d )\n\n",100-a);
+                            }
+                            if (c=='A')
+                            {
+                                printf("\n\n[ *** ARRAY ( MATRIX , DETERMENENT ) *** ]  \n\n");
+                                for (a=1;a<100;a++)
+                                {   
+                                    printf(" Question is : \n");
+                                    printf (" A. Take a input ( integer ) array and calculate the sum of all elements in array. \n");
+                                    printf (" B. Take a input ( integer ) array and calculate the product of all elements in array. \n");
+                                    printf (" C. Take a input ( integer ) array and find out maxmum value out of all elments in array. \n");
+                                    printf (" D. Take a input ( integer ) array and find out minimum value out of all elments in array. \n");
+                                    printf (" E. Take a input ( integer ) array and find second least element in array. \n");
+                                    printf (" F. Take a integer input ' n ' and create an array containing squares of all natural numbers till ' n ' and print the elements of array. \n");
+                                    printf (" G. Take a input ( integer ) array and change the value of all odd indexed element to it's second mutiplle [ 2 ] and increment all even indexed value by 10. \n");
+                                    printf (" H. Take a input ( integer ) array and integer and cout the number of elements in array grater than a input number. ( integer ) \n");
+                                    printf (" I. Take a input ( integer ) array and find diffrence between the sum of elements at even indices to the sum of elements at odd indices of array. \n");
+                                    printf (" J. Take a input ( integer ) array and find second largest element in array. \n");
+                                    printf (" K. Take a input ( integer ) array and copy the contents of one array into another in revers order. \n");
+                                    printf (" L. Take a input ( integer ) array and store elements of array in reverse order without using any extra array. \n");
+                                    printf (" M. Take a input ( integer ) array and check if it is paindrome or not. \n");
+                                    printf (" N. Take a input ( integer ) array or integer and search if a given number is present in array or not. If it present then print thir index number. \n");
+                                    printf (" O. Back to previous array reated question.\n");
+                                    printf (" P. Back to previous question.\n");
+                                    printf("\nANS :- ");
+                                    scanf("  %c",&c);
+                                    if ((c=='A')||(c=='B')||(c=='C')||(c=='D')||(c=='E')||(c=='F')||(c=='G')||(c=='H')||(c=='I')||(c=='J')||(c=='K')||(c=='L')||(c=='M')||(c=='N')||(c=='O')||(c=='P'))
+                                    {
+                                        break;
+                                    }
+                                    else 
+                                    printf(" INVALID INPUT; PLEASE TRY AGAIN ( remains try %d )\n\n",100-a);
+                                }
+                                switch (c)
+                                {
+                                    case 'A' :  {
+                                                    printf(" \n\nTake a input array and calculate the sum of all elements in array.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    int arr[n];
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    b=1;
+                                                    d=0;
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        d+=arr[a];
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    printf("Sum of all elements of given array is : %d ",d);
+                                                    break;
+                                                }
+                                    case 'B' :  {
+                                                    printf(" \n\nTake a input array and calculate the product of all elements in array.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    d=1;
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        d*=arr[a];
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    printf("Product of all elements of given array is : %d ",d);
+                                                    break;
+                                                }
+                                    case 'C' :  {
+                                                    printf(" \n\nTake a input array and find out maxmum value out of all elments in array.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    d=INT_MIN;  
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        if(arr[a]>d)
+                                                        {
+                                                            d=arr[a];
+                                                        }
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    printf("Maxmum value out of all elements in given array is : %d ",d);
+                                                    break;
+                                                }
+                                    case 'D' :  {
+                                                    printf(" \n\nTake a input array and find out minimum value out of all elments in array.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    d=INT_MAX;  
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        if(arr[a]<d)
+                                                        {
+                                                            d=arr[a];
+                                                        }
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    printf("Minimum value out of all elements in given array is : %d ",d);
+                                                    break;
+                                                }
+                                    case 'E' :  {
+                                                    printf(" \n\nTake a input ( integer ) array and find second least element in array.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    d=INT_MAX;
+                                                    m=INT_MAX;  
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        if(arr[a]<d)
+                                                        {
+                                                            d=arr[a];
+                                                        }
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        if(d!=arr[a])
+                                                        {
+                                                            if (arr[a]<m)   
+                                                            {
+                                                                m=arr[a];
+                                                            }
+                                                        }
+                                                    }
+                                                    printf("Second least element in given array is : %d ",m);
+                                                    break;
+                                                }
+                                    case 'F' :  {
+                                                    printf(" \n\nTake a integer input ' n ' and create an array containing squares of all natural numbers till ' n ' and print the elements of array.\n\n");
+                                                    printf("Enter a number : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nArray is : {");
+                                                    int arr[n];
+                                                    m=1;
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        arr[a]=m*m;
+                                                        m++;
+                                                        printf(" %d ",arr[a] );
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    break;
+                                                }
+                                    case 'G' :  {
+                                                    printf(" \n\nTake a input ( integer ) array and change the value of all odd indexed element to it's second mutiplle [ 2 ] and increment all even indexed value by 10.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    d=INT_MAX;  
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        if(arr[a]<d)
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    printf("\nArray after perform task is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        if (a%2==0)
+                                                        {
+                                                            printf(" %d ",arr[a] * 2 );
+                                                        }
+                                                        else 
+                                                        {
+                                                            printf(" %d ",arr[a] + 10 );
+                                                        }
+                                                        if(arr[a]<d)
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    break;
+                                                }
+                                    case 'H' :  {
+                                                    printf(" \n\nTake a input ( integer ) array and integer and cout the number of elements in array grater than a input number. ( integer ) .\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    d=0;  
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("Enter a number to cout grater than numbers in array : ");
+                                                    scanf ("  %d",&m);
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                        if (arr[a]>m)
+                                                        {
+                                                            d++;
+                                                        }
+                                                    }
+                                                    printf("Number of elements grater than ( %d ) in array  :  %d ",m,d);
+                                                    break;
+                                                }
+                                    case 'I' :  {
+                                                    printf(" \n\nTake a input ( integer ) array and find diffrence between the sum of elements at even indices to the sum of elements at odd indices of array.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    int arr[n];
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    b=1;
+                                                    d=0;
+                                                    m=0;
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        if (a%2==0)
+                                                        {
+                                                            d++;
+                                                        }
+                                                        else 
+                                                        {
+                                                            m++;
+                                                        }
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    printf("Sum of all elements at even indices of array is : %d \n",d);
+                                                    printf("Sum of all elements at odd indices of array is : %d \n",m);
+
+                                                    printf("Diffrence between Sum of all elements at even indices and odd indices of array is : %d \n",d-m);
+                                                    break;
+                                                }
+                                    case 'J' :  {
+                                                    printf(" \n\nTake a input ( integer ) array and find second largest element in array.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    d=INT_MIN;
+                                                    m=INT_MIN;  
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        if(arr[a]>d)
+                                                        {
+                                                            d=arr[a];
+                                                        }
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        if(d!=arr[a])
+                                                        {
+                                                            if (arr[a]>m)   
+                                                            {
+                                                                m=arr[a];
+                                                            }
+                                                        }
+                                                    }
+                                                    printf("Second largest element in given array is : %d ",m);
+                                                    break;
+                                                }
+                                    case 'K' :  {
+                                                    printf(" \n\nTake a input ( integer ) array and copy the contents of one array into another in revers order.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr1[n];
+                                                    int arr2[n];
+                                                    b=1;
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr1[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr1[a] );
+                                                        arr2[(n-a)-1]=arr1[a];
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    printf("\nSecond array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr2[a] );
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    break;
+                                                }
+                                    case 'L' :  {
+                                                    printf(" \n\nTake a input ( integer ) array and store elements of array in reverse order without using any extra array.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    for(a=0;a<n/2;a++)
+                                                    {
+                                                        arr[a]+=arr[(n-a)-1];
+                                                        arr[(n-a)-1]=arr[a]-arr[(n-a)-1];
+                                                        arr[a]=arr[a]-arr[(n-a)-1];
+                                                    }
+                                                    printf("\nArray after op. is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    break;
+                                                }
+                                    case 'M' :  {
+                                                    printf(" \n\nTake a input ( integer ) array and check if it is paindrome or not.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=1;
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                    }
+                                                    f=true;
+                                                    for(a=1;a<n/2;a++)
+                                                    {
+                                                        if ( arr[a]!=arr[(n-a)-1])
+                                                        {
+                                                            f= false;
+                                                        }
+                                                    }
+                                                    if( f==true )
+                                                    {
+                                                        printf("Given array is paindrome. \n");
+                                                    }
+                                                    else
+                                                        {
+                                                            printf("Given array is not a paindrome. \n");
+                                                        }
+                                                    break;
+                                                }
+                                    case 'N' :  {
+                                                    printf(" \n\nTake a input ( integer ) array or integer and search if a given number is present in array or not. If it present then print thir index number.\n\n");
+                                                    printf("Enter a number of elements in array : ");
+                                                    scanf ("  %d",&n);
+                                                    printf("\nEnter a elements of array : \n\n");
+                                                    int arr[n];
+                                                    b=0; 
+                                                    f=false;
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf("Enter a ( %d ) element of an array : ",b);
+                                                        scanf ("  %d",&arr[a]);
+                                                        b++;
+                                                    }
+                                                    printf("\n\nEnter a number to check it is present in array or not : ");
+                                                    scanf ("  %d",&m);
+                                                    printf("\nGiven array is : {");
+                                                    for(a=0;a<n;a++)
+                                                    {
+                                                        printf(" %d ",arr[a] );
+                                                        (a==n-1) ? printf(" ") : printf(","); 
+                                                        if (a==n-1)
+                                                        {
+                                                            printf("}\n");
+                                                        }
+                                                        if (arr[a]==m)
+                                                        {
+                                                            d=a;
+                                                            f=true;
+                                                        }
+                                                    }
+                                                    if( f==true )
+                                                    {
+                                                        printf("\n\nGiven number %d is present in array on index %d.",m,d);
+                                                    }
+                                                    else
+                                                        {
+                                                            printf("\n\nGiven number %d is not present in given array.",m);
+                                                        }
+                                                    break;
+                                                }
+                                    case 'O' :  {
+                                                    goto replay2;
+                                                }
+                                    case 'P' :  {
+                                                    printf("\n\n");
+                                                    goto quact1;
+                                                    break;
+                                                }
+                                    default :   printf(" INVALID INPUT; PLEASE TRY AGAIN !!!");
+                                }
+                            }
+                            else if (c=='B')
+                                {
+                                    printf("\n\n[ *** ARRAY ( MATRIX , DETERMENENT ) *** ]  \n\n");
+                                    for (a=1;a<100;a++)
+                                    {   
+                                        printf(" Question is : \n");
+                                        printf (" A. Take a input 2D array which store roll no. and marks obtaned by n number of students and also find avrage marks in cass side by side in a matrix . \n");
+                                        printf (" B. Take a two input 2D array as a matrix A and B having same dimension ( index ) and perform addition of them in third matrix C. ( A + B = C ) \n");
+                                        printf (" C. Take a two input 2D array as a matrix A and B having same dimension ( index ) and perform subtraction of them in third matrix C. ( A - B = C ) \n");
+                                        printf (" D. Take a two input 2D array as a matrix A and B having same dimension ( index ) and perform mutipication of them in third matrix C. ( A * B = C ) \n");
+                                        printf (" E. Take a input 2D array as a matrix and find out maxmum value out of all elments in 2D array. \n");
+                                        printf (" F. Take a input 2D array as a matrix and find out value of it's determent. \n");
+                                        printf (" G. Take a input 2D array as a matrix and find out it's transpose matrix. \n");
+                                        printf (" H. Take a input 2D array as a matrix and find out minium value out of all elments in 2D array. \n");
+                                        printf (" I. Take a input 2D array as a square matrix and find out it is a identity matrix or not. \n");
+                                        printf (" J. Back to previous array reated question.\n");
+                                        printf (" K. Back to previous question.\n");
+                                        printf("\nANS :- ");
+                                        scanf("  %c",&c);
+                                        if ((c=='A')||(c=='B')||(c=='C')||(c=='D')||(c=='E')||(c=='F')||(c=='G')||(c=='H')||(c=='I')||(c=='J')||(c=='K'))
+                                        {
+                                            break;
+                                        }
+                                        else 
+                                        printf(" INVALID INPUT; PLEASE TRY AGAIN ( remains try %d )\n\n",100-a);
+                                    }
+                                    switch (c)
+                                    {
+                                        case 'A' :  {
+                                                        printf(" \n\nTake a input array and calculate the sum of all elements in array.\n\n");
+                                                        printf("Enter a number of students in class : ");
+                                                        scanf ("  %d",&n);
+                                                        m=2;
+                                                        int arr[n] [m];
+                                                        printf("\nEnter a elements of array : \n\n");
+                                                        int e =1;
+                                                        d=1;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                if (b==0)
+                                                                {
+                                                                    printf("Enter a roll number of student %d : ",e);
+                                                                }
+                                                                else
+                                                                    {
+                                                                        printf("Enter a marks of student %d obtained in exam : ",e);
+                                                                    }
+                                                                scanf ("  %d",&arr[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven data is :\n");
+                                                        e=1;
+                                                        f=0;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("%d. student is : roll no.= ",e);
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                if (b==0)
+                                                                {
+                                                                    printf(" %d  ",arr[a][b]);
+                                                                }
+                                                                else  { printf("; marks = %d ",arr[a][b]); f+=arr[a][b]; }
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf(" \n");
+                                                        }
+                                                        f/=n;
+                                                        printf("\nAvrage of class is : %.2f \n",f);
+                                                        break;
+                                                    }
+                                        case 'B' :  {
+                                                        printf(" \n\nTake a two input 2D array as a matrix A and B having same dimension ( index ) and perform addition of them in third matrix C. ( A + B = C )\n\n");
+                                                        printf("Enter a number of row's in matrix : ");
+                                                        scanf ("  %d",&n);
+                                                        printf("Enter a number of column's in matrix : ");
+                                                        scanf ("  %d",&m);
+                                                        int arr1[n] [m] , arr2[n][m];
+                                                        printf("\nEnter a elements of matrix A : \n\n");
+                                                        int e =1;
+                                                        d=1;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("A( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix A is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|  ");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nEnter a elements of matrix B : \n\n");
+                                                        e =1;
+                                                        d=1;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("B( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr2[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix B is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr2[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nAddition of matrix ( A + B = c ) :\n");
+                                                        int arr3[n][m];
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                arr3[a][b]=(arr1[a][b] + arr2[a][b]);
+                                                                printf(" %5d ",arr3[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        break;
+                                                    }
+                                        case 'C' :  {
+                                                        printf(" \n\nTake a two input 2D array as a matrix A and B having same dimension ( index ) and perform subtraction of them in third matrix C. ( A - B = C )\n\n");
+                                                        printf("Enter a number of row's in matrix : ");
+                                                        scanf ("  %d",&n);
+                                                        printf("Enter a number of column's in matrix : ");
+                                                        scanf ("  %d",&m);
+                                                        int arr1[n] [m] , arr2[n][m];
+                                                        printf("\nEnter a elements of matrix A : \n\n");
+                                                        int e =1;
+                                                        d=1;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("A( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix A is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|  ");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nEnter a elements of matrix B : \n\n");
+                                                        e =1;
+                                                        d=1;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("B( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr2[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix B is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr2[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nsubtractoin of matrix ( A - B = c ) :\n");
+                                                        int arr3[n][m];
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                arr3[a][b]=(arr1[a][b] - arr2[a][b]);
+                                                                printf(" %5d ",arr3[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        break;
+                                                    } 
+                                        case 'D' :  {
+                                                        printf(" \n\nTake a two input 2D array as a matrix A and B having same dimension ( index ) and perform subtraction of them in third matrix C. ( A - B = C )\n\n");
+                                                        printf("Enter a number of row's in matrix : ");
+                                                        scanf ("  %d",&n);
+                                                        printf("Enter a number of column's in matrix : ");
+                                                        scanf ("  %d",&m);
+                                                        if (n!=m)
+                                                        {
+                                                            printf("Product of any matrix is ony possibe when dimensions are same it means ony for square matrix");
+                                                            break;
+                                                        }
+                                                        int arr1[n] [m] , arr2[n][m];
+                                                        printf("\nEnter a elements of matrix A : \n\n");
+                                                        int e =1;
+                                                        d=1;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("A( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix A is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|  ");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nEnter a elements of matrix B : \n\n");
+                                                        e =1;
+                                                        d=1;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("B( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr2[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix B is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr2[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nsubtractoin of matrix ( A - B = c ) :\n");
+                                                        int arr3[n][m];
+                                                            for(a = 0; a < n;a++) 
+                                                            {     
+                                                                for(b = 0; b < n; b++) 
+                                                                { 
+                                                                    int sum = 0;
+                                                                    for(int x = 0; x < n; x++) 
+                                                                    {
+                                                                        sum += arr1[a][x] * arr2[x][b];
+                                                                    }
+                                                                    arr3[a][b] = sum;
+                                                                }
+                                                            }
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr3[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        break;
+                                                    } 
+                                        case 'E' :  {
+                                                        printf(" \n\nTake a input 2D array as a matrix and find out maxmum value out of all elments in 2D array.\n\n");
+                                                        printf("Enter a number of row's in matrix : ");
+                                                        scanf ("  %d",&n);
+                                                        printf("Enter a number of column's in matrix : ");
+                                                        scanf ("  %d",&m);
+                                                        int arr1[n] [m] ;
+                                                        printf("\nEnter a elements of matrix A : \n\n");
+                                                        int e =1,t=INT_MIN;
+                                                        d=1;
+
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("A( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix A is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|  ");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                if(arr1[a][b]>t)
+                                                                {
+                                                                    t=arr1[a][b];
+                                                                }
+                                                                printf(" %5d ",arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nMaximum valueelement in given matrix is : %d \n",t);
+                                                        break;
+                                                    }
+                                        case 'F' :  {
+                                                        printf(" \n\nTake a input 2D array as a matrix and find determinant of matrix.\n\n");
+
+                                                        printf("Enter number of rows in matrix : ");
+                                                        scanf(" %d", &n);
+
+                                                        printf("Enter number of columns in matrix : ");
+                                                        scanf(" %d", &m);
+
+                                                        int arr1[n][m];
+                                                        int det;
+                                                        if (n != m)
+                                                        {
+                                                            printf("Determinant of any matrix is only possible when dimensions are same (square matrix only).\n");
+                                                            break;   // back to menu
+                                                        }
+
+                                                        if (n > 3)
+{
+    printf("This program currently supports determinant only for up to 3x3 matrix.\n");
+    break;
+}
+
+printf("\nEnter elements of matrix A : \n\n");
+e = 1;
+d = 1;
+
+for (a = 0; a < n; a++)
+{
+    for (b = 0; b < m; b++)
+    {
+        printf("A( %d , %d ) = ", e, d);
+        scanf(" %d", &arr1[a][b]);
+        d++;
+    }
+    e++;
+    d = 1;
+}
+
+printf("\nGiven matrix A is :\n");
+for (a = 0; a < n; a++)
+{
+    printf("|  ");
+    for (b = 0; b < m; b++)
+    {
+        printf(" %5d ", arr1[a][b]);
+    }
+    printf(" |\n");
+}
+
+/* ---------- Determinant calculation ---------- */
+
+if (n == 1)
+{
+    det = arr1[0][0];
+}
+else if (n == 2)
+{
+    det = arr1[0][0]*arr1[1][1] - arr1[0][1]*arr1[1][0];
+}
+else  /* n == 3 */
+{
+    det =  arr1[0][0]*(arr1[1][1]*arr1[2][2] - arr1[1][2]*arr1[2][1])
+         - arr1[0][1]*(arr1[1][0]*arr1[2][2] - arr1[1][2]*arr1[2][0])
+         + arr1[0][2]*(arr1[1][0]*arr1[2][1] - arr1[1][1]*arr1[2][0]);
+}
+
+printf("\nDeterminant of given matrix A = %d\n", det);
+break;
+                                        }
+                                        case 'G' :  {
+                                                        printf(" \n\nTake a input 2D array as a matrix and find out it's transpose matrix.\n\n");
+                                                        printf("Enter a number of row's in matrix : ");
+                                                        scanf ("  %d",&n);
+                                                        printf("Enter a number of column's in matrix : ");
+                                                        scanf ("  %d",&m);
+                                                        int arr1[n] [m] , arr2[n][m] ;
+                                                        printf("\nEnter a elements of matrix A : \n\n");
+                                                        int e =1;
+                                                        d=1;
+
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("A( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix A is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|  ");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nTranspose of matrix A is ( A^T ) : \n");
+                                                         // Finding transpose
+                                                        for( a = 0; a < n; a++) 
+                                                        {
+                                                            for( b = 0; b < m; b++) 
+                                                            {
+                                                                arr2[b][a] = arr1[a][b];
+                                                            }
+                                                        }
+                                                        for(a=0;a<m;a++)
+                                                        {
+                                                            printf("|  ");
+                                                            for (b=0;b<n;b++)
+                                                            {
+                                                                printf(" %5d ",arr2[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        break;
+                                                    }
+                                        case 'H' :  {
+                                                        printf(" \n\nTake a input 2D array as a matrix and find out minium value out of all elments in 2D array.\n\n");
+                                                        printf("Enter a number of row's in matrix : ");
+                                                        scanf ("  %d",&n);
+                                                        printf("Enter a number of column's in matrix : ");
+                                                        scanf ("  %d",&m);
+                                                        int arr1[n] [m] ;
+                                                        printf("\nEnter a elements of matrix A : \n\n");
+                                                        int e =1,t=INT_MAX;
+                                                        d=1;
+
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("A( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix A is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|  ");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                if(arr1[a][b]<t)
+                                                                {
+                                                                    t=arr1[a][b];
+                                                                }
+                                                                printf(" %5d ",arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        printf("\nMinimum value element in given matrix is : %d \n",t);
+                                                        break;
+                                                    }
+                                        case 'I' :  {
+                                                        printf(" \n\nTake a input 2D array as a square matrix and find out it is a identity matrix or not.\n\n");
+                                                        printf("Enter a number of row's in matrix : ");
+                                                        scanf ("  %d",&n);
+                                                        printf("Enter a number of column's in matrix : ");
+                                                        scanf ("  %d",&m);
+                                                        int arr1[n] [m] ;
+                                                        printf("\nEnter a elements of matrix A : \n\n");
+                                                        int e =1;
+                                                        d=1;
+                                                        f=true;
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf("A( %d , %d ) = ",e,d);
+                                                                scanf ("  %d",&arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                        }
+                                                        printf("\nGiven matrix A is :\n");
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            printf("|  ");
+                                                            for (b=0;b<m;b++)
+                                                            {
+                                                                printf(" %5d ",arr1[a][b]);
+                                                                d++;
+                                                            }
+                                                            e++;
+                                                            d=1;
+                                                            printf("\t%3c\n",124);
+                                                        }
+                                                        for(a=0;a<n;a++)
+                                                        {
+                                                            for(b=0;b<m;b++)
+                                                            {
+                                                                if(((a==b) && (arr1[a][b]== 1 ))|| ((a!=b)&&(arr1[a][b]==0)))
+                                                                {
+                                                                    f=true;
+                                                                }
+                                                                else
+                                                                {
+                                                                    f=false;
+                                                                    break;
+                                                                }
+                                                            }
+                                                        }
+                                                        if(f==false)
+                                                        {
+                                                            printf("\nGiven matrix A is not a identity matrix. \n");
+                                                        }
+                                                        else
+                                                            {
+                                                                printf("\nGiven matrix A is a identity matrix. \n");
+                                                            }
+                                                        break;
+                                                    }
+                                        case 'J' :  {
+                                                        goto replay2;
+                                                    }
+                                        case 'K' :  {
+                                                        printf("\n\n");
+                                                        goto quact1;
+                                                        break;
+                                                    }
+                                    }
+                                }
+                        }
+                        else if (c=='F')
+                            {
+                                printf("\n\n[ *** NUMBER SYSTEM (ONY FOR INT IN/OP) *** ]  \n\n");
+                                for (a=1;a<100;a++)
+                                {   
+                                    printf(" Question is : \n");
+                                    printf (" A. Take a input decimal number and convert it in binary number. \n");
+                                    printf (" B. Take a input binary number and convert it in decimal number. \n");
+                                    printf (" C. Take a input decimal number and convert it in octal number.\n");
+                                    printf (" D. Take a input octal number and convert it in decimal number. \n");
+                                    printf (" E. Take a input decimal number and convert it in hexadecimal number. \n");
+                                    printf (" F. Take a input hexadecimal number and convert it in decimal number. \n");
+                                    printf (" G. Back to previous question.\n");
+                                    printf("\nANS :- ");
+                                    scanf("  %c",&c);
+                                    if ((c=='A')||(c=='B')||(c=='C')||(c=='D')||(c=='E')||(c=='F')||(c=='G'))
+                                    {
+                                        break;
+                                    }
+                                    else 
+                                    printf(" INVALID INPUT; PLEASE TRY AGAIN ( remains try %d )\n\n",100-a);
+                                }
+                                switch (c)
+                                {
+                                    case 'A' :  {
+                                                    printf(" \n\nTake a input decimal number and convert it in binary number. \n\n");
+                                                    printf("Enter a decimal number : ");
+                                                    scanf("   %d",&n);
+                                                    m=0,b=0,d=1;
+                                                    while (n > 0) 
+                                                    {
+                                                        m = n % 2;       
+                                                        b += m * d; 
+                                                        d *=  10;    
+                                                        n = n / 2;        
+                                                    }
+                                                    printf("\nBinary number = %d\n", b);
+                                                    break;
+                                                }
+                                    case 'B' :  {
+                                                    printf(" \n\nTake a input binary number and convert it in decimal number. \n\n");
+                                                    printf("Enter a binary number : ");
+                                                    scanf("   %d",&n);
+                                                    m=0,d=0,b=1;
+                                                    while (n > 0) {
+                                                    m = n % 10;      
+                                                    d = d + m * b; 
+                                                    b = b * 2;         // base
+                                                    n = n / 10;    
+                                                    }
+                                                    printf("\nDecimal number = %d\n", d);
+                                                    break;
+                                                }
+                                    case 'C' :  {
+                                                    printf(" \n\nTake a input decimal number and convert it in octal number. \n\n");
+                                                    printf("Enter a decimal number : ");
+                                                    scanf("   %d",&n);
+                                                    m=0,d=0,b=1;
+                                                    while (n > 0) 
+                                                    {
+                                                        m = n % 8;              // remainder (0�7)
+                                                        d = d + m * b; 
+                                                        b = b * 10;         
+                                                        n = n / 8;              
+                                                    }
+                                                    printf("\nOctal number = %d\n", d);
+                                                    break;
+                                                }
+                                    case 'D' :  {
+                                                    printf(" \n\nTake a input octal number and convert it in decimal number.\n\n");
+                                                    printf("Enter a octal number : ");
+                                                    scanf("   %d",&n);
+                                                    m=0,d=0,b=1;
+                                                    while (n > 0) 
+                                                    {
+                                                        m = n % 10;            // last digit (0�7)
+                                                        d = d + m * b; 
+                                                        b = b * 8;             // weights: 1,8,64,...
+                                                        n = n / 10;          // remove last digit
+                                                    }
+                                                    printf("\nDecimal number = %d\n", d);
+                                                    break;
+                                                }
+                                    case 'E' :  {
+                                                    printf(" \n\nTake a input decimal number and convert it in hexadecimal number.\n\n");
+                                                    printf("Enter a decimal number : ");
+                                                    scanf("   %d",&n);
+                                                    m=0,a=0;
+                                                    char h[20];
+                                                    if (n == 0) 
+                                                    {
+                                                        printf("Hexadecimal number = 0");
+                                                        return 0;
+                                                    }
+
+                                                    while (n > 0) 
+                                                    {
+                                                        m = n % 16;
+
+                                                        if (m < 10)
+                                                            h[a] = m + '0';     // 0�9
+                                                        else
+                                                            h[a] = (m - 10) + 'A'; // A�F
+
+                                                        a++;
+                                                        n = n / 16;
+                                                    }
+                                                    printf("\nHexadecimal number = ");
+                                                    for (int b = a - 1; b >= 0; b--) 
+                                                    {
+                                                        printf("%c",h[b]);
+                                                    }
+                                                    break;
+                                                }
+                                    case 'F' :  {
+                                                    printf(" \n\nTake a input hexadecimal number and convert it in decimal number.\n\n");
+                                                    printf("Enter a hexadecimal number : ");
+                                                    char h[20];
+                                                    a = 0, d = 0, m=0;
+                                                    scanf("  %s",h);
+                                                    while (h[a] != '\0')
+                                                    {
+                                                        if (h[a] >= '0' && h[a] <= '9')
+                                                        m = h[a] - '0';          // 0�9
+                                                        else if (h[a] >= 'A' && h[a] <= 'F')
+                                                        m = h[a] - 'A' + 10;     // A�F -> 10�15
+                                                        else if (h[a] >= 'a' && h[a] <= 'f')
+                                                        m = h[a] - 'a' + 10;     // a�f -> 10�15
+                                                        else 
+                                                        {
+                                                            printf("Invalid hexadecimal digit: %c\n", h[a]);
+                                                            break;
+                                                        }
+                                                        d = d * 16 + m;    // shift left & add
+                                                        a++;
+                                                    }
+                                                    printf("Decimal number = %d", d);
+                                                    break;
+                                                }
+                                    case 'G' :  {
+                                                    printf("\n\n");
+                                                    goto quact1;
+                                                    break;
+                                                }
+                                }
+                            }
+    while (1>0)
+    {
+        printf(" \n\nCHOOSE ANY ONE : \n");
+        printf (" A. Run this code again.               B. End this code. ");
+        printf("\nANS :- ");
+        scanf("  %c",&c);
+        if (c=='A')
+        {
+            goto restart;
+        }
+        else if (c=='B')
+                {
+                    return 0;
+                }
+            else
+                 printf(" INVALID INPUT; PLEASE TRY AGAIN !!!\n\n");
+    }
+}
